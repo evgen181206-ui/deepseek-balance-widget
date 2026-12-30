@@ -3,6 +3,12 @@
 Нативное приложение для macOS (SwiftUI + MenuBarExtra), которое постоянно показывает
 баланс DeepSeek API в строке меню.
 
+## Есть версия для Omarchy (Linux)
+
+Карточка баланса на обоях Omarchy Linux — на основе плагина
+[anishfn/omarchy-widgets](https://github.com/anishfn/omarchy-widgets) (MIT):
+[Omarchy/README.md](Omarchy/README.md) — установка, настройки, безопасность ключа.
+
 ## Скачать
 
 Готовая сборка (macOS 14+, Apple Silicon): **[DeepSeekBalance.app.zip — Releases](https://github.com/evgen181206-ui/deepseek-balance-widget/releases/latest)**
